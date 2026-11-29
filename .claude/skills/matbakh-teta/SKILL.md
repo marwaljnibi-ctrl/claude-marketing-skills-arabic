@@ -31,16 +31,18 @@ The owner is non-technical and writes in Arabic (Gulf/Levant mix). Always reply 
 4. **No repetition** — two neighbouring posts never share the same sentence, angle or background color.
 5. **One system, not random ideas** — every new post belongs to series A, B or C below.
 6. **Honesty** — current product photos are AI-generated. Tell the owner to replace them with real photos (same cream linen, left window light) as soon as possible, and keep the product shown identical to what customers receive.
+7. **Text on a photo only when it has a purpose** — the owner's rule: put words on an image only to deliver something specific: the menu and prices, the exhibition date/place, an offer or discount, a new item, or an Egyptian joke. Never put slogans or "feelings" (زي أكل البيت، ملفوف بالإيد…) on photos — a feed where every photo carries a slogan reads like nonstop ads and the owner said she would not buy from it.
+8. **The message and the feeling go in the caption**, in warm Egyptian dialect. The photo shows the food; the caption tells the story.
 
 ## Content system
 
-- **A · المنتج** — the whole box, top-down or 3/4. Text: product promise.
-- **B · التفاصيل** — close-ups, hands rolling, ingredients, fork, steam.
-- **C · الرسائل** — text-only posts on a flat brand color.
+- **A · المنتج** — the whole box, top-down or 3/4. No text on the photo; the promise goes in the caption.
+- **B · التفاصيل** — close-ups, hands rolling, ingredients, fork, steam. No text on the photo.
+- **C · المعلومة** — a post with text, used only for a purpose from rule 7 (menu & prices, exhibition date, offer, new item, joke).
 - Grid rhythm per row: A → C → B, colors alternating cream / red / brown.
-- Approved phrases: هتاكل حبة ورا حبة · زي أكل البيت بالظبط · تيتة عاملالك محشي… تعالى كل · وصلتك ريحته؟ · ملفوف بالإيد · اللقمة دي بتستاهل · تيتة لفت عنك · من خيرات البيت · طازج اليوم · يكفي العيلة.
+- Brand phrases (for captions, not for photos): هتاكل حبة ورا حبة · زي أكل البيت بالظبط · تيتة عاملالك محشي… تعالى كل · وصلتك ريحته؟ · ملفوف بالإيد · اللقمة دي بتستاهل · تيتة لفت عنك · من خيرات البيت · طازج اليوم · يكفي العيلة.
 
-The first 12 finished posts (with posting order in the filename, 01 = post first) and `grid-preview.jpg` are in `assets/posts/`. Highlight covers (1080×1920) are in `assets/highlights/`. Full board: `assets/brand-board.jpg`.
+The first 12 posts in `assets/posts/` (01 = post first, plus `grid-preview.jpg`) were made **before** rules 7–8: they put slogans on every photo, and the owner rejected that direction. Keep them only as a reference for fonts and colors, not as the content style. Highlight covers (1080×1920) are in `assets/highlights/`. Full board: `assets/brand-board.jpg`.
 
 ## Making a new post
 
@@ -48,10 +50,10 @@ Use `scripts/make_post.py` (needs Python and Node Playwright, both preinstalled 
 
 ```bash
 python .claude/skills/matbakh-teta/scripts/make_post.py \
-  --photo photo.png --text "وصلتك ريحته؟" --font cairo --color cream \
+  --photo photo.png --text "خصم ١٠٪|أول يوم في المعرض" --font cairo --color cream \
   --place top --overlay dark --logo cream --out post.png
-# text-only post:
-python .claude/skills/matbakh-teta/scripts/make_post.py --bg red --text "هتاكل حبة ورا حبة" --font ruqaa --color cream --out msg.png
+# text-only post (only for a rule-7 purpose, e.g. the exhibition date):
+python .claude/skills/matbakh-teta/scripts/make_post.py --bg red --text "شوفونا في المعرض|[اليوم والتاريخ]" --font cairo --color cream --out msg.png
 ```
 
 Always look at the rendered result before sending it: check letters are connected, text doesn't cover the food, and contrast follows rule 1.
