@@ -39,4 +39,4 @@ Instagram shows the newest first, so post 01 ends up bottom-right of the grid.
 Live rolling at the booth, open steaming pot, free tasting, hand-held cup ("خدها معاك… وكمّل الفسحة"), 3 sizes only with the middle one marked "الأكثر طلباً", "خذ ٥ حبات… والسادسة علينا".
 
 ## Never
-Fake reviews or testimonials, claims like "الأفضل" without proof, text in yellow on cream.
+Fake reviews or testimonials, claims like "الأفضل" without proof, any yellow text (yellow is decoration on brown only), pattern behind text or on food photos.

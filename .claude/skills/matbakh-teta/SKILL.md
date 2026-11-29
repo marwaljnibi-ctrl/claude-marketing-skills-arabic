@@ -19,13 +19,21 @@ The owner is non-technical and writes in Arabic (Gulf/Levant mix). Always reply 
   | Secondary 30% | أحمر طوبي | `#C8412B` |
   | Text / frame | بني قهوة | `#3B2418` |
   | Accent <5% | أخضر زيتوني | `#5C7A3A` — only as the grape-leaf icon `assets/logo/grape-leaf.svg` (filled, no outline; owner approved), used rarely: a small touch above text or as a divider, not in every post |
-  | Decoration only | أصفر زعفراني | `#E9A23B` |
+  | Decoration only | أصفر زعفراني | `#E9A23B` — decoration only (steam lines, the pattern), and only on brown backgrounds. Never used for text. |
 - **Fonts:** headlines **Cairo Black**; tagline **Aref Ruqaa Bold**; warm alternative for playful posts **Marhey Bold**. Max 2 fonts per design. Files in `assets/fonts/`.
 - **Logo:** hand-lettered red wordmark. Use only the files in `assets/logo/` — never redraw or retype it (AI tools break Arabic letters).
 
+## Pattern & decoration (where and how)
+- **Pattern** = rotated diamonds taken from the logo dots. Three versions only: red on cream, cream on red, yellow on brown.
+  Use it as a **thin band top and bottom of a text post**, story edges, stickers, wrapping paper, the exhibition runner. Never directly behind text, never on food photos.
+- **Yellow steam lines** — decoration on brown posts only (see `assets/examples/yellow-steam-on-brown.png`).
+- **Grape leaf** (`assets/logo/grape-leaf.svg`) — rare touch above text or as a divider.
+- One decoration per post at most.
+- Correct examples: `assets/examples/`. Full usage board (v2): `assets/brand-board.jpg`.
+
 ## Hard-won rules (each came from a real mistake)
 
-1. **Contrast** — red on cream 4.2 ✓, brown on cream 12.3 ✓, cream on brown 12.3 ✓, yellow on brown 6.7 ✓. **Forbidden:** yellow text on cream (1.8), red text on brown (2.9), red sign directly on green garden (1.0 — always keep a cream background or brown frame between them).
+1. **Contrast & text colors** — text is only ever cream, red or brown: red on cream 4.2 ✓, brown on cream 12.3 ✓, cream on brown 12.3 ✓, cream on red 4.2 ✓. **Forbidden:** red text on brown (2.9), any yellow text (yellow is decoration only), red sign directly on green garden (1.0 — keep a cream background or brown frame between them).
 2. **Arabic text is never rendered by an image model.** Generate photos with *no text*, then add text and logo afterwards with the real fonts (script below, or Canva).
 3. **Product lock** — the food and box are never redrawn. To change mood, change only surroundings/light. Pixel-exact guarantee only comes from compositing (cut out product → new scene → paste original back).
 4. **No repetition** — two neighbouring posts never share the same sentence, angle or background color.
