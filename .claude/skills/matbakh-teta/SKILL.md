@@ -18,7 +18,7 @@ The owner is non-technical and writes in Arabic (Gulf/Levant mix). Always reply 
   | Primary 60% | كريمي | `#F6EBD9` |
   | Secondary 30% | أحمر طوبي | `#C8412B` |
   | Text / frame | بني قهوة | `#3B2418` |
-  | Accent <5% | أخضر زيتوني | `#5C7A3A` |
+  | Accent <5% | أخضر زيتوني | `#5C7A3A` — only as the grape-leaf icon `assets/logo/grape-leaf.svg` (filled, no outline; owner approved), used rarely: a small touch above text or as a divider, not in every post |
   | Decoration only | أصفر زعفراني | `#E9A23B` |
 - **Fonts:** headlines **Cairo Black**; tagline **Aref Ruqaa Bold**; warm alternative for playful posts **Marhey Bold**. Max 2 fonts per design. Files in `assets/fonts/`.
 - **Logo:** hand-lettered red wordmark. Use only the files in `assets/logo/` — never redraw or retype it (AI tools break Arabic letters).
