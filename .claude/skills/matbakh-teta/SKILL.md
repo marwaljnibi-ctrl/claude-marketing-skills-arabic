@@ -1,6 +1,6 @@
 ---
 name: matbakh-teta
-description: Brand kit and working rules for "مطبخ تيتة" (Matbakh Teta), a homemade Egyptian mahshi food brand. Use this skill for ANY work on مطبخ تيتة or the owner's mahshi project — Instagram posts, captions, stories, highlight covers, logo use, colors and fonts, AI food-photo prompts (ChatGPT / GPT Image), editing product photos, the exhibition booth sign, table and display, menus, or marketing ideas — even if the user only says "the project", "my brand", "المحشي", "تيتة", "البوست", "اللوحة" or "الصور" without naming the skill.
+description: Brand kit and working rules for "مطبخ تيتة" (Matbakh Teta), a homemade Egyptian food brand in the UAE (mahshi, koshari; Instagram @matbakh.teta.ae). Use this skill for ANY work on مطبخ تيتة or the owner's mahshi project — Instagram posts, captions, stories, highlight covers, logo use, colors and fonts, AI food-photo prompts (ChatGPT / GPT Image), editing product photos, the exhibition booth sign, table and display, menus, or marketing ideas — even if the user only says "the project", "my brand", "المحشي", "تيتة", "البوست", "اللوحة" or "الصور" without naming the skill.
 ---
 
 # مطبخ تيتة — Brand skill
@@ -9,7 +9,7 @@ The owner is non-technical and writes in Arabic (Gulf/Levant mix). Always reply 
 
 ## Brand in one screen
 
-- **Name:** مطبخ تيتة — Egyptian mahshi (rolled grape leaves, stuffed cabbage, stuffed zucchini) in a kraft paper box with a clear lid.
+- **Name:** مطبخ تيتة — Egyptian home food in the UAE (Instagram @matbakh.teta.ae): mahshi (rolled grape leaves, stuffed cabbage, stuffed zucchini) in a kraft paper box with a clear lid, plus koshari. Prices in AED.
 - **Tagline:** هتاكل حبة ورا حبة (Egyptian "هـ" future tense; written without diacritics).
 - **Personality:** دافي · بيتي · بسيط · شهي — warm, homemade, simple, appetizing. Never luxury, never "cute", never cluttered.
 - **Colors (60/30/10):**
@@ -29,32 +29,44 @@ The owner is non-technical and writes in Arabic (Gulf/Levant mix). Always reply 
 2. **Arabic text is never rendered by an image model.** Generate photos with *no text*, then add text and logo afterwards with the real fonts (script below, or Canva).
 3. **Product lock** — the food and box are never redrawn. To change mood, change only surroundings/light. Pixel-exact guarantee only comes from compositing (cut out product → new scene → paste original back).
 4. **No repetition** — two neighbouring posts never share the same sentence, angle or background color.
-5. **One system, not random ideas** — every new post belongs to series A, B or C below.
+5. **One system, not random ideas** — every new post is a Photo, a Text post or a Combined post (see below).
 6. **Honesty** — current product photos are AI-generated. Tell the owner to replace them with real photos (same cream linen, left window light) as soon as possible, and keep the product shown identical to what customers receive.
-7. **Text on a photo only when it has a purpose** — the owner's rule: put words on an image only to deliver something specific: the menu and prices, the exhibition date/place, an offer or discount, a new item, or an Egyptian joke. Never put slogans or "feelings" (زي أكل البيت، ملفوف بالإيد…) on photos — a feed where every photo carries a slogan reads like nonstop ads and the owner said she would not buy from it.
-8. **The message and the feeling go in the caption**, in warm Egyptian dialect. The photo shows the food; the caption tells the story.
+7. **Words and photos live in separate posts** — the owner's approved direction. Food photos stay clean (no text). Brand sentences get their own **text-only post** on a flat brand color (cream, red or brown) with brand fonts, placed between photos in the grid. Putting a slogan on every photo was tried and rejected: it reads like nonstop ads.
+8. **Text and image are combined only when there is a reason** — an offer/discount, a joke, the exhibition or an event, a new item, or the menu and prices. See "Combined posts" below for the styles she approved.
+9. **The feeling and the story go in the caption**, in warm Egyptian dialect.
 
-## Content system
+## Content system (the live account is the reference)
 
-- **A · المنتج** — the whole box, top-down or 3/4. No text on the photo; the promise goes in the caption.
-- **B · التفاصيل** — close-ups, hands rolling, ingredients, fork, steam. No text on the photo.
-- **C · المعلومة** — a post with text, used only for a purpose from rule 7 (menu & prices, exhibition date, offer, new item, joke).
-- Grid rhythm per row: A → C → B, colors alternating cream / red / brown.
-- Brand phrases (for captions, not for photos): هتاكل حبة ورا حبة · زي أكل البيت بالظبط · تيتة عاملالك محشي… تعالى كل · وصلتك ريحته؟ · ملفوف بالإيد · اللقمة دي بتستاهل · تيتة لفت عنك · من خيرات البيت · طازج اليوم · يكفي العيلة.
+The account **@matbakh.teta.ae** (UAE; bio: مطبخ تيتة | محشي . كشري . أكل مصري | الإمارات) already shows the approved rhythm:
+clean food photo → text-only post → clean food photo → text-only post → logo post.
 
-The first 12 posts in `assets/posts/` (01 = post first, plus `grid-preview.jpg`) were made **before** rules 7–8: they put slogans on every photo, and the owner rejected that direction. Keep them only as a reference for fonts and colors, not as the content style. Highlight covers (1080×1920) are in `assets/highlights/`. Full board: `assets/brand-board.jpg`.
+- **صورة · Photo** — clean food photo, no text: box, fork close-up, hands rolling, ingredients, steam, sharing. Clean originals in `assets/photos/` (files marked `mixedbox` show a different box with stuffed peppers; confirm with the owner before using).
+- **كلام · Text post** — one short sentence, flat brand color, brand font, nothing else (logo optional and small). Approved examples: `assets/posts/04-msg-rehto.jpg` (وصلتك ريحته؟, brown), `12-msg-teta-mahshi.jpg` (تيتة عاملالك محشي… تعالى كل, cream, Marhey), `08-msg-habba.jpg` (هتاكل حبة ورا حبة, red, Ruqaa), `01-logo-red.jpg`.
+- **مدموج · Combined post** — only for a rule-8 reason.
+- Grid: alternate photo / text so no two text posts or two photos of the same angle sit side by side; rotate the text-post colors cream / red / brown.
+- Sentences for text posts or captions: هتاكل حبة ورا حبة · زي أكل البيت بالظبط · تيتة عاملالك محشي… تعالى كل · وصلتك ريحته؟ · ملفوف بالإيد · اللقمة دي بتستاهل · تيتة لفت عنك · من خيرات البيت · طازج اليوم · يكفي العيلة.
+
+### Combined posts — the styles she approved (make our own version, never copy)
+1. **Joke = funny line + picture together.** Example she liked (another brand, tyb.inb "أطايب العنب", a UAE competitor): a grape-leaf roll and a cabbage roll drawn as characters (mustache, sunglasses) walking hand in hand, with the line "الزين مايمشي لحاله". For مطبخ تيتة: our own characters and Egyptian lines, on cream, logo small. Because a competitor already uses mahshi characters, give ours a distinct look (e.g. a "تيتة" character, Egyptian expressions, brand red/brown).
+2. **Announcement / exhibition / offer = designed poster with motion.** Example she liked: an invitation card coming out of a vintage paper envelope, with the event name, place and dates, posted as a short animated video. Not the same design, but the same idea: a designed card in brand colors + light movement (Reels). Ways to add motion: Canva "Animate", CapCut, or the `arcads:static-to-motion` skill (needs Arcads credits).
+3. **Illustration + text.** Example she liked: flat two-color illustration of a Gulf family sharing a plate around a table, big bold title, one color family. For us: line/flat illustration in red or brown on cream, an Egyptian/Emirati family scene, logo or a short line. Allowed when it fits the identity (warm, homemade, not childish).
+
+The 12 posts in `assets/posts/` also include photo posts with a slogan written on the photo (02, 03, 05, 06, 07, 09, 10, 11): that is the **rejected** style — do not repeat it. The text-only ones (01, 04, 08, 12) are the approved style. Highlight covers (1080×1920) are in `assets/highlights/`. Full board: `assets/brand-board.jpg`.
 
 ## Making a new post
 
 Use `scripts/make_post.py` (needs Python and Node Playwright, both preinstalled in Claude Code cloud sessions):
 
 ```bash
+# text-only post (the normal case):
+python .claude/skills/matbakh-teta/scripts/make_post.py \
+  --bg brown --text "وصلتك|ريحته؟" --font cairo --color cream --place center --out msg.png
+# combined post (only with a reason, e.g. an offer):
 python .claude/skills/matbakh-teta/scripts/make_post.py \
   --photo photo.png --text "خصم ١٠٪|أول يوم في المعرض" --font cairo --color cream \
-  --place top --overlay dark --logo cream --out post.png
-# text-only post (only for a rule-7 purpose, e.g. the exhibition date):
-python .claude/skills/matbakh-teta/scripts/make_post.py --bg red --text "شوفونا في المعرض|[اليوم والتاريخ]" --font cairo --color cream --out msg.png
+  --place top --overlay dark --logo cream --out offer.png
 ```
+The script makes still images only. Illustrations, characters and animated announcements are made in Canva / ChatGPT / CapCut (or Arcads skills with credits), then checked against the identity: brand colors, Arabic spelled correctly, logo from `assets/logo/` pasted on, not redrawn.
 
 Always look at the rendered result before sending it: check letters are connected, text doesn't cover the food, and contrast follows rule 1.
 
