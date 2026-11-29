@@ -26,9 +26,10 @@ The owner is non-technical and writes in Arabic (Gulf/Levant mix). Always reply 
 ## Pattern & decoration (where and how)
 - **Pattern** = rotated diamonds taken from the logo dots. Three versions only: red on cream, cream on red, yellow on brown.
   Use it as a **thin band top and bottom of a text post**, story edges, stickers, wrapping paper, the exhibition runner. Never directly behind text, never on food photos.
+- **Use the pattern sparingly** (owner's request): roughly one post in every 6–9 on the feed, never two neighbouring posts, never on every story. Most text posts stay plain: flat color + sentence. The aim is a quiet, recognisable signature, not a decorated feed; overusing it would swing the account into the cluttered, "designed" look the owner already rejected. When unsure, leave it out.
 - **Yellow steam lines** — decoration on brown posts only (see `assets/examples/yellow-steam-on-brown.png`).
 - **Grape leaf** (`assets/logo/grape-leaf.svg`) — rare touch above text or as a divider.
-- One decoration per post at most.
+- One decoration per post at most, and most posts have none.
 - Correct examples: `assets/examples/`. Full usage board (v2): `assets/brand-board.jpg`.
 
 ## Hard-won rules (each came from a real mistake)
