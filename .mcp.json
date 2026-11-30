@@ -2,7 +2,8 @@
   "mcpServers": {
     "api-anything": {
       "command": "npx",
-      "args": ["-y", "api-anything@0.5.0", "mcp"]
+      "args": ["-y", "api-anything@0.5.0", "mcp"],
+      "env": { "NODE_USE_ENV_PROXY": "1" }
     }
   }
 }
