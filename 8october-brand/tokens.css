@@ -1,0 +1,31 @@
+/* 8 أكتوبر — رموز الهوية البصرية (Design Tokens) */
+@font-face{font-family:"Alexandria";font-weight:400;src:url(fonts/alexandria-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Alexandria";font-weight:600;src:url(fonts/alexandria-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Alexandria";font-weight:700;src:url(fonts/alexandria-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Alexandria";font-weight:800;src:url(fonts/alexandria-arabic-800-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Alexandria";font-weight:900;src:url(fonts/alexandria-arabic-900-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Alexandria";font-weight:400;src:url(fonts/alexandria-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF}
+@font-face{font-family:"Alexandria";font-weight:700;src:url(fonts/alexandria-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF}
+@font-face{font-family:"Alexandria";font-weight:800;src:url(fonts/alexandria-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF}
+@font-face{font-family:"Plex Arabic";font-weight:400;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Plex Arabic";font-weight:500;src:url(fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Plex Arabic";font-weight:700;src:url(fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Plex Arabic";font-weight:400;src:url(fonts/ibm-plex-sans-arabic-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF}
+@font-face{font-family:"Plex Arabic";font-weight:700;src:url(fonts/ibm-plex-sans-arabic-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF}
+
+:root{
+  /* الأساس — من الشعار (لا يتغيّر) */
+  --forest:#2F4F3A;   /* أخضر الشعار */
+  --emerald:#0E6E3F;  /* الأخضر الزمرّدي — لون الحساب الحالي بعد ضبطه */
+  /* الألوان الجديدة */
+  --night:#0F241C;    /* ليل الجبل — خلفيات داكنة فاخرة */
+  --sand:#F1E8D8;     /* رمل الشرقية — خلفيات فاتحة بدل الأبيض */
+  --gold:#E8B04A;     /* لُبان — التمييز والدعوة لاتخاذ إجراء */
+  --rose:#C8414F;     /* ورد الجبل الأخضر — الفعاليات والورش والعاجل */
+  --sea:#1D5873;      /* بحر مسقط — الأرقام والنتائج والشركات والمناقصات */
+  --mint:#8FD9B0;     /* نعناع — للرسوم البيانية على الخلفيات الداكنة فقط */
+  --white:#FFFFFF;
+
+  --font-display:"Alexandria",system-ui,sans-serif;
+  --font-body:"Plex Arabic",system-ui,sans-serif;
+}

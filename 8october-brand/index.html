@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8 أكتوبر — دليل الهوية البصرية الموسّعة</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--sand);color:var(--night);font:400 18px/1.75 var(--font-body)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+  h1,h2,h3{font-family:var(--font-display);margin:0}
+  h2{font-size:40px;font-weight:800;color:var(--forest);margin-bottom:12px}
+  h3{font-size:22px;font-weight:700}
+  p{margin:0 0 12px;max-width:68ch}
+  section{padding:72px 0;border-top:2px solid rgba(47,79,58,.15)}
+  .lead{font-size:20px;color:#3d4a43}
+
+  header{background:var(--night);color:#fff;position:relative;overflow:hidden;padding:72px 0 80px}
+  header::before{content:"";position:absolute;inset:0;opacity:.07;background-image:
+    repeating-linear-gradient(0deg,var(--mint) 0 1.5px,transparent 1.5px 64px),
+    repeating-linear-gradient(60deg,var(--mint) 0 1.5px,transparent 1.5px 64px),
+    repeating-linear-gradient(120deg,var(--mint) 0 1.5px,transparent 1.5px 64px)}
+  header .wrap{position:relative;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+  header img{width:180px;height:180px;border-radius:50%;background:#fff}
+  header h1{font-size:64px;font-weight:900;line-height:1.15}
+  header p{color:#C9D6CF;font-size:20px;margin-top:16px}
+  .spectrum{display:flex;height:14px;margin-top:32px;border-radius:7px;overflow:hidden;max-width:560px;box-shadow:0 0 0 2px rgba(255,255,255,.28)}
+  .spectrum i{flex:var(--w)}
+
+  .grid{display:grid;gap:20px}
+  .swatches{grid-template-columns:repeat(4,1fr)}
+  .sw{border-radius:20px;overflow:hidden;background:#fff}
+  .sw .c{height:150px;padding:16px;display:flex;align-items:flex-end;font:700 15px/1 var(--font-display);direction:ltr;justify-content:flex-end}
+  .sw .t{padding:14px 16px 18px;font-size:15px;line-height:1.6}
+  .sw .t b{font:700 18px/1.4 var(--font-display);display:block}
+  .sw .t small{color:#5b6a62}
+  .tag{display:inline-block;font:600 12px/1 var(--font-display);padding:6px 10px;border-radius:99px;margin-bottom:6px}
+  .keep{background:var(--forest);color:#fff}.new{background:var(--gold);color:var(--night)}
+
+  .ratio{display:flex;height:84px;border-radius:18px;overflow:hidden;margin:24px 0 12px;font:700 18px/1 var(--font-display)}
+  .ratio div{display:flex;align-items:center;justify-content:center;color:#fff}
+
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:20px;overflow:hidden;font-size:16px}
+  th,td{padding:16px 18px;text-align:right;vertical-align:top;border-bottom:1px solid #eee5d6}
+  th{background:var(--forest);color:#fff;font:700 16px/1.4 var(--font-display)}
+  .chip{display:inline-flex;gap:6px;align-items:center}
+  .chip i{width:22px;height:22px;border-radius:6px;display:inline-block;border:1px solid rgba(0,0,0,.08)}
+
+  .type{grid-template-columns:1fr 1fr}
+  .card{background:#fff;border-radius:20px;padding:28px}
+  .spec{font-size:14px;color:#5b6a62;direction:ltr;text-align:right}
+
+  .motifs{grid-template-columns:repeat(3,1fr)}
+  .motif{height:180px;border-radius:16px;margin-bottom:14px;display:grid;place-items:center}
+  .m1{background:var(--forest);background-image:
+    repeating-linear-gradient(0deg,rgba(241,232,216,.25) 0 1.5px,transparent 1.5px 36px),
+    repeating-linear-gradient(60deg,rgba(241,232,216,.25) 0 1.5px,transparent 1.5px 36px),
+    repeating-linear-gradient(120deg,rgba(241,232,216,.25) 0 1.5px,transparent 1.5px 36px)}
+  .m2{background:var(--sea)}
+  .m2 div{width:120px;height:138px;background:var(--gold);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+  .m3{background:var(--night);gap:10px;grid-auto-flow:column}
+  .m3 span{color:var(--night);font:700 16px/1 var(--font-display);background:var(--gold);padding:10px 16px;border-radius:99px;display:inline-flex;gap:8px;align-items:center}
+  .m3 span i{width:10px;height:14px;background:currentColor;clip-path:polygon(50% 0,100% 62%,92% 85%,50% 100%,8% 85%,0 62%)}
+
+  .posts{grid-template-columns:repeat(3,1fr)}
+  .posts figure{margin:0}
+  .posts img{width:100%;border-radius:14px;display:block;box-shadow:0 10px 30px rgba(15,36,28,.18)}
+  .posts figcaption{font-size:15px;margin-top:10px;color:#3d4a43}
+  .posts figcaption b{font-family:var(--font-display);color:var(--night)}
+
+  .dd{grid-template-columns:1fr 1fr}
+  .dd ul{margin:0;padding-inline-start:20px}
+  .do{border-top:6px solid var(--emerald)}.dont{border-top:6px solid var(--rose)}
+  code{direction:ltr;display:inline-block;font-size:14px;background:#eee5d6;padding:1px 6px;border-radius:6px}
+  footer{background:var(--forest);color:var(--sand);padding:28px 0;font-size:15px}
+  @media (max-width:800px){.swatches,.posts,.motifs{grid-template-columns:1fr 1fr}.type,.dd{grid-template-columns:1fr}header h1{font-size:40px}header .wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div>
+      <h1>هوية 8 أكتوبر<br>بألوان أوسع</h1>
+      <p>نفس الشعار ونفس الأخضر الذي يعرفه الجمهور، مع لوحة ألوان مستوحاة من عُمان تعطي كل نوع محتوى شخصيته، فيتوقف المتابع عند المنشور بدل أن يمرّ عليه.</p>
+      <div class="spectrum">
+        <i style="--w:4;background:var(--forest)"></i><i style="--w:3;background:var(--emerald)"></i><i style="--w:3;background:var(--night)"></i><i style="--w:3;background:var(--sand)"></i><i style="--w:1.2;background:var(--gold)"></i><i style="--w:1;background:var(--rose)"></i><i style="--w:1.4;background:var(--sea)"></i>
+      </div>
+    </div>
+    <img src="assets/logo-from-profile.png" alt="شعار 8 أكتوبر">
+  </div>
+</header>
+
+<main class="wrap">
+
+<section style="border-top:0">
+  <h2>لماذا نوسّع الألوان؟</h2>
+  <p class="lead">الحساب اليوم يعتمد على درجة أخضر واحدة في أغلب المنشورات. هذا بنى تعرّفاً جيداً على العلامة، لكنه جعل الشبكة تبدو كمنشور واحد يتكرر: النصيحة والعرض والتهنئة والورشة كلها بنفس الشكل، فلا يعرف المتابع نوع المنشور قبل أن يقرأه.</p>
+  <p>الحل ليس تغيير الأخضر بل إضافة ألوان مساندة لها وظيفة واضحة: كل لون يعني نوع محتوى. الأخضر يبقى المالك الأول للهوية، والألوان الجديدة تظهر كأدوار محددة وليس كزينة.</p>
+</section>
+
+<section>
+  <h2>لوحة الألوان</h2>
+  <p>لونان من الهوية الحالية، وستة ألوان جديدة مأخوذة من عُمان: ليل الجبال، رمال الشرقية، لُبان ظفار، ورد الجبل الأخضر، وبحر مسقط.</p>
+  <div class="grid swatches" style="margin-top:24px">
+    <div class="sw"><div class="c" style="background:var(--forest);color:#fff">#2F4F3A</div><div class="t"><span class="tag keep">ثابت</span><b>أخضر الشعار</b>الشعار، شريط التواصل، العناوين على الفاتح<br><small>أبيض عليه: 9.1:1</small></div></div>
+    <div class="sw"><div class="c" style="background:var(--emerald);color:#fff">#0E6E3F</div><div class="t"><span class="tag keep">ثابت</span><b>الزمرّدي</b>لون الحساب الحالي، للمناسبات والعلامة الأساسية<br><small>أبيض عليه: 6.3:1</small></div></div>
+    <div class="sw"><div class="c" style="background:var(--night);color:#fff">#0F241C</div><div class="t"><span class="tag new">جديد</span><b>ليل الجبل</b>خلفية داكنة فاخرة للأرقام والنتائج والريلز<br><small>أبيض عليه: 16.3:1</small></div></div>
+    <div class="sw"><div class="c" style="background:var(--sand);color:var(--night)">#F1E8D8</div><div class="t"><span class="tag new">جديد</span><b>رمل الشرقية</b>الخلفية الفاتحة بدل الأبيض والرمادي<br><small>ليل الجبل عليه: 13.4:1</small></div></div>
+    <div class="sw"><div class="c" style="background:var(--gold);color:var(--night)">#E8B04A</div><div class="t"><span class="tag new">جديد</span><b>لُبان</b>التمييز، الأزرار، الدعوة لإجراء<br><small>على الداكن فقط · 8.3:1</small></div></div>
+    <div class="sw"><div class="c" style="background:var(--rose);color:#fff">#C8414F</div><div class="t"><span class="tag new">جديد</span><b>ورد الجبل الأخضر</b>الورش والفعاليات والعروض المحدودة<br><small>أبيض عليه: 4.9:1</small></div></div>
+    <div class="sw"><div class="c" style="background:var(--sea);color:#fff">#1D5873</div><div class="t"><span class="tag new">جديد</span><b>بحر مسقط</b>باقات الشركات، المناقصات، المحتوى المؤسسي<br><small>أبيض عليه: 7.8:1</small></div></div>
+    <div class="sw"><div class="c" style="background:var(--mint);color:var(--night)">#8FD9B0</div><div class="t"><span class="tag new">جديد</span><b>نعناع</b>الرسوم البيانية والخطوط الرفيعة على ليل الجبل فقط<br><small>على ليل الجبل: 9.9:1</small></div></div>
+  </div>
+
+  <h3 style="margin-top:44px">نسبة الاستخدام في كل تصميم</h3>
+  <div class="ratio">
+    <div style="flex:60;background:linear-gradient(90deg,var(--emerald),var(--forest),var(--night))">٦٠٪ عائلة الأخضر والليل</div>
+    <div style="flex:30;background:var(--sand);color:var(--night)">٣٠٪ رمل وأبيض</div>
+    <div style="flex:10;background:var(--gold);color:var(--night)">١٠٪</div>
+  </div>
+  <p>العشرة بالمئة الأخيرة للون تمييز <b>واحد فقط</b> في المنشور (لُبان أو ورد أو بحر)، وليس للثلاثة معاً. عند استخدام الورد أو البحر كخلفية كاملة، يأخذ مكان الأخضر في نسبة الستين.</p>
+</section>
+
+<section>
+  <h2>كل نوع محتوى له لون</h2>
+  <p>هذا هو قلب الهوية الجديدة. عندما يرى المتابع الورد يعرف أن هناك فعالية، وعندما يرى ليل الجبل والذهبي يعرف أن هناك أرقاماً ونتائج. والشبكة تصير متنوعة ومنظمة في الوقت نفسه.</p>
+  <table style="margin-top:20px">
+    <tr><th>نوع المحتوى</th><th>الخلفية</th><th>العنوان</th><th>التمييز</th><th>أمثلة من الحساب</th></tr>
+    <tr><td><b>نصائح وتعليم</b></td><td><span class="chip"><i style="background:var(--sand)"></i>رمل</span></td><td><span class="chip"><i style="background:var(--forest)"></i>أخضر الشعار</span></td><td><span class="chip"><i style="background:var(--gold)"></i>لُبان</span></td><td>أهم ٤ خطوات في صناعة المحتوى، أصعب قرار يتخذه صاحب عمل</td></tr>
+    <tr><td><b>نتائج وأرقام</b></td><td><span class="chip"><i style="background:var(--night)"></i>ليل الجبل</span></td><td>أبيض</td><td><span class="chip"><i style="background:var(--gold)"></i>لُبان</span> <span class="chip"><i style="background:var(--mint)"></i>نعناع</span></td><td>كيف ضاعفنا مبيعات عميلنا، الإعلان ما يفشل</td></tr>
+    <tr><td><b>ورش وفعاليات</b></td><td><span class="chip"><i style="background:var(--rose)"></i>ورد</span></td><td>أبيض</td><td><span class="chip"><i style="background:var(--night)"></i>ليل</span> + لُبان للزر</td><td>ورشة عميلك أولاً، معرض الشركات، ملتقى المرأة</td></tr>
+    <tr><td><b>مناسبات وطنية ودينية</b></td><td><span class="chip"><i style="background:var(--emerald)"></i>الزمرّدي</span></td><td><span class="chip"><i style="background:var(--gold)"></i>لُبان</span></td><td>أبيض</td><td>رمضان، العيد، يوم المعلم، يوم الأرض</td></tr>
+    <tr><td><b>خدمات الشركات والمناقصات</b></td><td><span class="chip"><i style="background:var(--sea)"></i>بحر</span></td><td>أبيض</td><td><span class="chip"><i style="background:var(--sand)"></i>رمل</span> + لُبان للزر</td><td>باقات Instagram للشركات، مجلس المناقصات</td></tr>
+    <tr><td><b>أغلفة الريلز</b></td><td>صورة + تدرّج ليل الجبل</td><td>أبيض</td><td>شريط جانبي بلون نوع المحتوى</td><td>التسويق عالم، كل مشكلة مبيعات، سلطنة عمان</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>الخطوط</h2>
+  <p>عائلتان فقط، وكلتاهما مجانية على Google Fonts وتعمل في Canva.</p>
+  <div class="grid type" style="margin-top:20px">
+    <div class="card">
+      <div style="font:900 64px/1.15 var(--font-display);color:var(--forest)">مبيعاتك بطيئة؟</div>
+      <h3 style="margin-top:16px">Alexandria — للعناوين</h3>
+      <p>هندسي وعريض، يقرأ بوضوح على الشاشة الصغيرة، وفيه حروف لاتينية متناسقة للأرقام والأسماء الإنجليزية.</p>
+      <div class="spec">ExtraBold 800 / Black 900 · line-height 1.1–1.3</div>
+    </div>
+    <div class="card">
+      <div style="font:500 26px/1.7 var(--font-body)">التسويق الناجح ليس مجرد إعلان، بل نقطة التقاء ذكية بين رؤيتك وتوقعات عملائك.</div>
+      <h3 style="margin-top:16px">IBM Plex Sans Arabic — للنصوص</h3>
+      <p>هادئ واحترافي ويناسب طابع الاستشارات. للفقرات وتفاصيل الورش وشريط التواصل.</p>
+      <div class="spec">Regular 400 / Medium 500 / Bold 700 · line-height 1.5–1.7</div>
+    </div>
+  </div>
+  <p style="margin-top:20px">أحجام منشور Instagram (1080×1350): العنوان الرئيسي ٩٠–١٣٠، العنوان الفرعي ٦٠–٧٦، النص ٣٦–٤٦، شريط التواصل ٢٦. لا تزيد عن ثلاثة أحجام في المنشور الواحد.</p>
+</section>
+
+<section>
+  <h2>عناصر جرافيكية مأخوذة من الشعار</h2>
+  <p>كل العناصر مشتقة من الشعار نفسه، فتربط أي تصميم بالعلامة حتى لو لم يظهر الشعار كبيراً.</p>
+  <div class="grid motifs" style="margin-top:20px">
+    <div><div class="motif m1"></div><h3>شبكة المثلثات</h3><p>من الشبكة داخل الشعار. خلفية خفيفة بشفافية ٦–١٠٪، وتستبدل الأوراق والنقوش العشوائية.</p></div>
+    <div><div class="motif m2"><div></div></div><h3>إطار السداسي</h3><p>من شكل الشعار. لإطار الأرقام الكبيرة والتهاني وصور الأشخاص.</p></div>
+    <div><div class="motif m3"><span><i></i>نوع المحتوى</span></div><h3>القطرة كعلامة</h3><p>قطرة الشعار تصبح نقطة في الشارات والقوائم، وتسبق اسم نوع المحتوى أعلى كل منشور.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>القوالب</h2>
+  <p>ستة قوالب جاهزة، واحد لكل نوع محتوى، بنفس الهيكل: الشعار في دائرة بيضاء أعلى اليسار، شارة نوع المحتوى أعلى اليمين، وشريط تواصل موحّد في الأسفل.</p>
+  <div class="grid posts" style="margin-top:24px">
+    <figure><img src="renders/post-1.png" alt=""><figcaption><b>نصائح وتعليم</b> · رمل + أخضر الشعار</figcaption></figure>
+    <figure><img src="renders/post-2.png" alt=""><figcaption><b>نتائج وأرقام</b> · ليل الجبل + لُبان</figcaption></figure>
+    <figure><img src="renders/post-3.png" alt=""><figcaption><b>ورش وفعاليات</b> · ورد الجبل + ليل</figcaption></figure>
+    <figure><img src="renders/post-4.png" alt=""><figcaption><b>مناسبات</b> · الزمرّدي + لُبان</figcaption></figure>
+    <figure><img src="renders/post-5.png" alt=""><figcaption><b>خدمات الشركات</b> · بحر مسقط + رمل</figcaption></figure>
+    <figure><img src="renders/post-6.png" alt=""><figcaption><b>غلاف ريلز</b> · صورة + شريط لون النوع</figcaption></figure>
+  </div>
+  <h3 style="margin-top:36px">ترتيب الشبكة</h3>
+  <p>لا تضع لونين متطابقين متجاورين. ترتيب مقترح لكل ٦ منشورات: ريلز، نصيحة (رمل)، نتائج (ليل)، ريلز، خدمات (بحر) أو ورشة (ورد)، نصيحة. المناسبات تدخل في مكان أي منشور حسب التاريخ.</p>
+</section>
+
+<section>
+  <h2>افعل ولا تفعل</h2>
+  <div class="grid dd" style="margin-top:20px">
+    <div class="card do"><h3>افعل</h3><ul>
+      <li>ابدأ اختيار اللون من نوع المحتوى وليس من المزاج</li>
+      <li>استخدم لون تمييز واحد في المنشور</li>
+      <li>ضع الشعار دائماً داخل الدائرة البيضاء</li>
+      <li>استخدم اللُبان للزر أو لكلمة واحدة مهمة فقط</li>
+      <li>اكتب الأرقام كبيرة وواضحة في منشورات النتائج</li>
+    </ul></div>
+    <div class="card dont"><h3>لا تفعل</h3><ul>
+      <li>لا تغيّر ألوان الشعار أو تضعه مباشرة على خلفية ملونة</li>
+      <li>لا تكتب نصاً صغيراً باللُبان على الأخضر (التباين ٣.٢ فقط، يصلح للعناوين الكبيرة)</li>
+      <li>لا تكتب بالورد على الرمل إلا بحجم عنوان كبير</li>
+      <li>لا تجمع الورد والبحر في منشور واحد</li>
+      <li>لا تستخدم النعناع خلفية أو على الفاتح</li>
+    </ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>للمصمم: الألوان جاهزة للنسخ</h2>
+  <p>أضف هذه القيم إلى Brand Kit في Canva بنفس الترتيب:</p>
+  <p><code>#2F4F3A</code> <code>#0E6E3F</code> <code>#0F241C</code> <code>#F1E8D8</code> <code>#E8B04A</code> <code>#C8414F</code> <code>#1D5873</code> <code>#8FD9B0</code> <code>#FFFFFF</code></p>
+  <p>الملفات المرافقة: <code>tokens.css</code> و<code>tokens.json</code> للمطوّرين، و<code>posts.html</code> مصدر القوالب القابل للتعديل.</p>
+</section>
+
+</main>
+<footer><div class="wrap">8 أكتوبر للاستشارات · دليل الهوية البصرية الموسّعة · الإصدار ١</div></footer>
+</body>
+</html>
