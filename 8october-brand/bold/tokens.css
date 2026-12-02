@@ -1,0 +1,21 @@
+/* 8 أكتوبر — الاتجاه الجريء (مستوحى من ديكور الدوبامين) */
+@import url(../tokens.css);
+@font-face{font-family:"Baloo Bhaijaan";font-weight:600;src:url(../fonts/baloo-bhaijaan-2-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Baloo Bhaijaan";font-weight:800;src:url(../fonts/baloo-bhaijaan-2-arabic-800-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Baloo Bhaijaan";font-weight:600;src:url(../fonts/baloo-bhaijaan-2-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF}
+@font-face{font-family:"Baloo Bhaijaan";font-weight:800;src:url(../fonts/baloo-bhaijaan-2-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF}
+
+:root{
+  --logo:#2F4F3A;     /* أخضر الشعار — لا يتغيّر */
+  --green:#1F5E3B;    /* أخضر زجاجي — اللون الأساسي */
+  --ink:#123322;      /* أخضر حبري — للنصوص */
+  --pink:#DB2175;     /* وردي فاقع — الطاقة والفعاليات */
+  --blush:#F7B6CF;    /* وردي ناعم — خلفيات وبطاقات */
+  --mustard:#E8A317;  /* خردلي — الأرقام والتمييز */
+  --orange:#F26522;   /* برتقالي — العروض والدعوة لإجراء */
+  --cream:#F6EDE0;    /* كريمي — الخلفية الفاتحة */
+  --white:#FFFFFF;
+
+  --font-display:"Baloo Bhaijaan",system-ui,sans-serif;
+  --font-body:"Plex Arabic",system-ui,sans-serif;
+}
