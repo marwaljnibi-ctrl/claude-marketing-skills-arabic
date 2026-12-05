@@ -37,7 +37,7 @@ def main():
     p.add_argument("--model", default="flux")
     p.add_argument("--seed", type=int)
     p.add_argument("--count", type=int, default=1)
-    p.add_argument("--out", default="image.png")
+    p.add_argument("--out", default="image.jpg")
     p.add_argument("--link-only", action="store_true")
     a = p.parse_args()
 

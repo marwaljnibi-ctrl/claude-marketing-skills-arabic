@@ -19,7 +19,7 @@ description: Generate images from a text description for free, with no API key (
 3. **شغّل السكربت** (يحفظ الصورة ويطبع رابطها):
 
 ```bash
-python3 scripts/generate.py "PROMPT IN ENGLISH" --width 1080 --height 1080 --out image.png
+python3 scripts/generate.py "PROMPT IN ENGLISH" --width 1080 --height 1080 --out image.jpg
 ```
 
    خيارات إضافية: `--model flux` (الافتراضي، الأفضل جودة) أو `--model turbo` (أسرع)، `--seed 42` لتكرار نفس النتيجة، `--count 3` لعدة نسخ مختلفة.
@@ -34,6 +34,8 @@ python3 scripts/generate.py "PROMPT IN ENGLISH" --width 1080 --height 1080 --out
 - واقترح عليه السماح بالنطاق `image.pollinations.ai` من إعدادات Claude (Settings → Capabilities → السماح بالوصول للشبكة / النطاقات الإضافية) ليعمل التحميل المباشر.
 
 ## ملاحظات
+
+- النسخة المجانية بدون تسجيل ترجع غالباً صورة 768×768 بعلامة مائية صغيرة لـ pollinations.ai في الزاوية، حتى لو طُلب مقاس أكبر. أخبر المستخدم بذلك.
 
 - الخدمة مجانية بدون تسجيل، وقد تكون بطيئة أحياناً أو ترجع خطأ مؤقتاً؛ السكربت يعيد المحاولة تلقائياً.
 - لا تستخدمها لصور أشخاص حقيقيين أو علامات تجارية لا يملكها المستخدم.
